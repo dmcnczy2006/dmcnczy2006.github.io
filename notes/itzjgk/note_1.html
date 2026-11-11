@@ -1,245 +1,71 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Notes | 笔记 | dmcnczy</title>
-
-    <!-- CSS FILES -->      
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <link href="/css/bootstrap.min.css" rel="stylesheet">
-
-    <link href="/css/bootstrap-icons.css" rel="stylesheet">
-
-    <link href="/css/apexcharts.css" rel="stylesheet">
-
-    <link href="/css/tooplate-mini-finance.css" rel="stylesheet">
-
-    <!-- Favicon.ico -->
-    <link rel="icon" href="/favicon.ico">
-<!--
-
-Tooplate 2135 Mini Finance
-
-https://www.tooplate.com/view/2135-mini-finance
-
-Bootstrap 5 Dashboard Admin Template
-
--->
-  </head>
-  
-  <body>
-    <header class="navbar sticky-top flex-md-nowrap">
-      <div class="col-md-3 col-lg-3 me-0 px-3 fs-6">
-        <a class="navbar-brand" href="/">
-          <i class="bi-box"></i>
-            <b>dmcnczy's Personal Page</b>
-        </a>
-      </div>
-
-      <button class="navbar-toggler position-absolute d-md-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <form class="custom-form header-form ms-lg-3 ms-md-3 me-lg-auto me-md-auto order-2 order-lg-0 order-md-0" action="#" method="get" role="form">
-        <input class="form-control" name="search" type="text" placeholder="Search" aria-label="Search">
-      </form>
-
-      <div class="navbar-nav me-lg-2">
-        <div class="nav-item text-nowrap d-flex align-items-center">
-
-          <div class="dropdown ps-1">
-            <a class="nav-link dropdown-toggle text-center" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="bi-three-dots-vertical"></i>
-            </a>
-
-            <ul class="dropdown-menu dropdown-menu-social bg-white shadow">
-              <div class="container">
-                <div class="row">
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/search.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Google</span>
-                    </a></li>
-                  </div>
-
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/spotify.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Spotify</span>
-                    </a></li>
-                  </div>
-
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/telegram.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Telegram</span>
-                    </a></li>
-                  </div>
-
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/snapchat.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Snapchat</span>
-                    </a></li>
-                  </div>
-
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/tiktok.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Tiktok</span>
-                    </a></li>
-                  </div>
-
-                  <div class="col-lg-4 col-md-4 col-4">
-                    <li><a class="dropdown-item text-center" href="#">
-                      <img src="images/social/youtube.png" class="profile-image img-fluid" alt="">
-                      <span class="d-block">Youtube</span>
-                    </a></li>
-                  </div>
-                </div>
-              </div>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-    </header>
-
-    <div class="container-fluid">
-      <div class="row">
-        <nav id="sidebarMenu" class="col-md-3 col-lg-3 d-md-block sidebar collapse">
-          <div class="position-sticky py-4 px-3 sidebar-sticky">
-            <ul class="nav flex-column h-100">
-                <li class="nav-item">
-                <a class="nav-link" href="/">
-                  <i class="bi-house-fill me-2"></i>
-                  Home | 首页
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a class="nav-link" href="profile.html">
-                  <i class="bi-person me-2"></i>
-                  Profile | 个人资料
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="notes.html">
-                  <i class="bi-book me-2"></i>
-                  Notes | 笔记
-                </a>
-              </li>
-
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html">
-                  <i class="bi-chat me-2"></i>
-                  Contact | 联系
-                </a>
-              </li>
-
-              <li class="nav-item featured-box mt-lg-5 mt-4 mb-4">
-                <img src="images/green_environ.png" class="img-fluid" alt="">
-                <span>alphaEnviron</span><br><br>
-                <a class="btn custom-btn" href="#">Go 去往</a>
-              </li>
-
-              <!--
-              <li class="nav-item border-top mt-auto pt-2">
-                <a class="nav-link" href="#">
-                  <i class="bi-box-arrow-left me-2"></i>
-                  Logout
-                </a>
-              </li> -->
-            </ul>
-          </div>
-        </nav>
-
-        <main class="main-wrapper col-md-9 ms-sm-auto py-4 col-lg-9 px-md-4 border-start">
-          <div class="title-group mb-3">
-            <h1 class="h2 mb-0">Notes 笔记</h1>
-          </div>
-
-          <div class="row my-4">
-            <div class="col-lg-12 col-12">
-              <div class="custom-block bg-white">
-                <h5 class="mb-4">Information Technology Notes for Zhejiang <i>Gaokao</i> 浙江高考《信息技术》笔记</h5>
-
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-                quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-                consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-              </div>
-            </div>
-
-            <div class="col-lg-7 col-12">
-              <div class="custom-block custom-block-balance">
-                <small>SHARING MY NOTES 分享这些笔记</small>
-
-                <h4 class="mt-2 mb-3">Welcome to share these notes.</h4>
-
-                <div class="d-flex align-items-center">
-                  <span>If you find the notes useful, please share them with others. Thank you!</span>
-                </div>
-                <div class="d-flex align-items-center mb-3">
-                  <span>如果您觉得这些笔记有用，请与他人分享。谢谢！</span>
-                </div>
-
-                <div class="d-flex">
-                  <div>
-                    <small>COPY THE LINK BELOW 复制下面的链接</small>
-                    <p>
-                      <a href="https://dmcnczy2006.github.io/notes.html">https://dmcnczy2006.github.io/notes.html</a>
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <footer class="site-footer">
-            <div class="container">
-              <div class="row">
-                
-                <div class="col-lg-12 col-12">
-                  <p class="copyright-text">Created by <b>dmcnczy</b> 2025 
-                  - <a rel="sponsored" href="https://github.com/dmcnczy2006/dmcnczy2006.github.io">Open Source Page</a> 
-                  - Design: <a rel="sponsored" href="https://www.tooplate.com" target="_blank">Tooplate</a></p>
-                </div>
-
-              </div>
-            </div>
-          </footer>
-        </main>
-
-      </div>
-    </div>
-
-    <!-- JAVASCRIPT FILES -->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/bootstrap.bundle.min.js"></script>
-    <script src="js/apexcharts.min.js"></script>
-    <script src="js/custom.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考察形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外" data-zh="欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考察形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外" data-en="欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考察形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外">
+  <meta name="author" content="dmcnczy">
+  <meta name="theme-color" content="#090e13">
+  <title>1 引言 · dmcnczy</title>
+  <link rel="icon" href="../../favicon.ico">
+  <script src="../../js/language.js?v=20261111a"></script>
+  <link rel="stylesheet" href="../../css/katex.min.css">
+  <link rel="stylesheet" href="../../css/site.css?v=20261111a">
+  <script defer src="../../js/vendor/gsap.min.js"></script>
+  <script defer src="../../js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../../js/vendor/marked.min.js"></script>
+  <script defer src="../../js/vendor/purify.min.js"></script>
+  <script defer src="../../js/vendor/highlight.min.js"></script>
+  <script defer src="../../js/vendor/katex.min.js"></script>
+  <script defer src="../../js/vendor/katex-auto-render.min.js"></script>
+  <script defer src="../../js/site.js?v=20261111a"></script>
+  <script defer src="../../js/markdown-renderer.js?v=20261111a"></script>
+  <noscript><style>.language-switch,.map-trigger,.note-sidebar{display:none!important}</style></noscript>
+</head>
+<body class="page-note" data-title-zh="1 引言 · dmcnczy" data-title-en="1 引言 · dmcnczy" data-note-path="itzjgk/note_1">
+<a class="skip-link" href="#note-content"><span data-lang="zh" lang="zh-CN">跳到正文</span><span data-lang="en" lang="en">Skip to content</span></a>
+<header class="topbar">
+  <a class="brand" href="../../index.html" aria-label="dmcnczy 首页" data-label-zh="dmcnczy 首页" data-label-en="dmcnczy home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>dmcnczy<span class="brand-dot">_</span></span></a>
+  <nav class="nav-dock" aria-label="主导航" data-label-zh="主导航" data-label-en="Main navigation" style="--active-route:2">
+    <a class="dock-link" href="../../index.html"><span class="dock-number">01</span><span><span data-lang="zh" lang="zh-CN">首页</span><span data-lang="en" lang="en">Home</span></span></a>
+    <a class="dock-link" href="../../profile.html"><span class="dock-number">02</span><span><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">About</span></span></a>
+    <a class="dock-link" href="../../notes.html" aria-current="page"><span class="dock-number">03</span><span><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">Notes</span></span></a>
+    <a class="dock-link" href="../../contact.html"><span class="dock-number">04</span><span><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">Contact</span></span></a>
+    <span class="dock-indicator" aria-hidden="true"></span>
+  </nav>
+  <div class="top-actions"><div class="language-switch" role="group" aria-label="语言" data-label-zh="语言" data-label-en="Language"><button type="button" data-set-language="zh" lang="zh-CN" aria-pressed="false" aria-label="切换为中文">中</button><span aria-hidden="true">/</span><button type="button" data-set-language="en" lang="en" aria-pressed="true" aria-label="Switch to English">EN</button></div><button class="map-trigger" type="button" aria-haspopup="dialog" aria-controls="site-map" aria-label="打开全站地图" data-label-zh="打开全站地图" data-label-en="Open site map"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><rect x="3" y="15" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/></svg><kbd aria-hidden="true">/</kbd></button></div>
+</header>
+<dialog id="site-map" class="site-map" aria-labelledby="map-title">
+  <div class="map-head"><p class="eyebrow"><span data-lang="zh" lang="zh-CN">选择下一站</span><span data-lang="en" lang="en">Choose your next stop</span></p><button class="map-close" type="button" aria-label="关闭全站地图" data-label-zh="关闭全站地图" data-label-en="Close site map">×</button></div>
+  <h2 id="map-title"><span data-lang="zh" lang="zh-CN">探索地图</span><span data-lang="en" lang="en">The exploration map.</span></h2>
+  <div class="map-links">
+    <a class="map-link" href="../../index.html"><span class="map-number">01</span><div><strong><span data-lang="zh" lang="zh-CN">首页</span><span data-lang="en" lang="en">Home</span></strong><small><span data-lang="zh" lang="zh-CN">从好奇心出发</span><span data-lang="en" lang="en">Start with curiosity</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../profile.html"><span class="map-number">02</span><div><strong><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">About</span></strong><small><span data-lang="zh" lang="zh-CN">背景、兴趣与工具</span><span data-lang="en" lang="en">Background, interests & tools</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../notes.html" aria-current="page"><span class="map-number">03</span><div><strong><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">Notes</span></strong><small><span data-lang="zh" lang="zh-CN">留下思考的轨迹</span><span data-lang="en" lang="en">A trail of thoughts</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../contact.html"><span class="map-number">04</span><div><strong><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">Contact</span></strong><small><span data-lang="zh" lang="zh-CN">让新的连接发生</span><span data-lang="en" lang="en">Make a new connection</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+  </div>
+  <a class="map-github" href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="map-hint">Press / to open</span>
+</dialog>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<main class="main note-main" id="main" tabindex="-1">
+  <div class="note-breadcrumb" data-entrance><a href="../../notes.html"><span aria-hidden="true">←</span> <span data-lang="zh" lang="zh-CN">全部笔记</span><span data-lang="en" lang="en">All notes</span></a><span>MARKDOWN / itzjgk/note_1</span></div>
+  <header class="note-header" data-entrance>
+    <p class="eyebrow"><span data-lang="zh" lang="zh-CN">信息技术</span><span data-lang="en" lang="en">Information technology</span></p>
+    <h1>1 引言</h1>
+    <div class="note-byline"><span class="note-format">MD</span><time datetime="2025-04-17">2025-04-17</time><span data-reading-time></span></div>
+  </header>
+  <div class="note-layout" data-reveal>
+    <article class="markdown-body" id="note-content" lang="zh-CN" data-markdown-source="note_1.md" data-reading-minutes="3" aria-busy="true">
+      <div class="note-loading"><span class="status-dot"></span><span data-lang="zh" lang="zh-CN">正在渲染 Markdown…</span><span data-lang="en" lang="en">Rendering Markdown…</span></div>
+    </article>
+    <aside class="note-sidebar" aria-label="笔记工具" data-label-zh="笔记工具" data-label-en="Note tools">
+      <details class="note-toc" id="note-toc" open><summary><span data-lang="zh" lang="zh-CN">本页目录</span><span data-lang="en" lang="en">On this page</span><span class="toc-count" id="toc-count"></span></summary><nav id="toc-links"></nav></details>
+      <a class="note-source" href="note_1.md" target="_blank" rel="noopener"><span>&lt;/&gt;</span><span data-lang="zh" lang="zh-CN">查看 Markdown 原文</span><span data-lang="en" lang="en">View Markdown source</span><span aria-hidden="true">↗</span></a>
+    </aside>
+  </div>
+  <noscript><p class="note-error">请启用 JavaScript 以渲染 Markdown，或直接打开上方的 Markdown 原文。 / Enable JavaScript to render this note, or open the Markdown source above.</p></noscript>
+  <nav class="note-pagination" aria-label="相邻笔记" data-label-zh="相邻笔记" data-label-en="Adjacent notes"><span class="note-page-disabled"></span><a class="note-page-link note-page-next" href="../../notes/itzjgk/note_4.html"><small><span data-lang="zh" lang="zh-CN">下一篇</span><span data-lang="en" lang="en">Next</span></small><strong>4 Python 语言基础</strong><span aria-hidden="true">→</span></a></nav>
+  <footer class="site-footer"><span>© 2026 dmcnczy · <span data-lang="zh" lang="zh-CN">保持好奇</span><span data-lang="en" lang="en">Stay curious</span></span><div class="footer-links"><a href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/dmcnczy2006/dmcnczy2006.github.io" target="_blank" rel="noopener noreferrer"><span data-lang="zh" lang="zh-CN">查看源码</span><span data-lang="en" lang="en">View source</span></a></div></footer>
+</main>
+</body>
 </html>

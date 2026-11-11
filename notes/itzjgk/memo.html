@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="(pandas, matplotlib, jieba, flask, Python for IoT)" data-zh="(pandas, matplotlib, jieba, flask, Python for IoT)" data-en="(pandas, matplotlib, jieba, flask, Python for IoT)">
+  <meta name="author" content="dmcnczy">
+  <meta name="theme-color" content="#090e13">
+  <title>信息技术笔记框架结构 · dmcnczy</title>
+  <link rel="icon" href="../../favicon.ico">
+  <script src="../../js/language.js?v=20261111a"></script>
+  <link rel="stylesheet" href="../../css/katex.min.css">
+  <link rel="stylesheet" href="../../css/site.css?v=20261111a">
+  <script defer src="../../js/vendor/gsap.min.js"></script>
+  <script defer src="../../js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="../../js/vendor/marked.min.js"></script>
+  <script defer src="../../js/vendor/purify.min.js"></script>
+  <script defer src="../../js/vendor/highlight.min.js"></script>
+  <script defer src="../../js/vendor/katex.min.js"></script>
+  <script defer src="../../js/vendor/katex-auto-render.min.js"></script>
+  <script defer src="../../js/site.js?v=20261111a"></script>
+  <script defer src="../../js/markdown-renderer.js?v=20261111a"></script>
+  <noscript><style>.language-switch,.map-trigger,.note-sidebar{display:none!important}</style></noscript>
+</head>
+<body class="page-note" data-title-zh="信息技术笔记框架结构 · dmcnczy" data-title-en="信息技术笔记框架结构 · dmcnczy" data-note-path="itzjgk/memo">
+<a class="skip-link" href="#note-content"><span data-lang="zh" lang="zh-CN">跳到正文</span><span data-lang="en" lang="en">Skip to content</span></a>
+<header class="topbar">
+  <a class="brand" href="../../index.html" aria-label="dmcnczy 首页" data-label-zh="dmcnczy 首页" data-label-en="dmcnczy home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>dmcnczy<span class="brand-dot">_</span></span></a>
+  <nav class="nav-dock" aria-label="主导航" data-label-zh="主导航" data-label-en="Main navigation" style="--active-route:2">
+    <a class="dock-link" href="../../index.html"><span class="dock-number">01</span><span><span data-lang="zh" lang="zh-CN">首页</span><span data-lang="en" lang="en">Home</span></span></a>
+    <a class="dock-link" href="../../profile.html"><span class="dock-number">02</span><span><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">About</span></span></a>
+    <a class="dock-link" href="../../notes.html" aria-current="page"><span class="dock-number">03</span><span><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">Notes</span></span></a>
+    <a class="dock-link" href="../../contact.html"><span class="dock-number">04</span><span><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">Contact</span></span></a>
+    <span class="dock-indicator" aria-hidden="true"></span>
+  </nav>
+  <div class="top-actions"><div class="language-switch" role="group" aria-label="语言" data-label-zh="语言" data-label-en="Language"><button type="button" data-set-language="zh" lang="zh-CN" aria-pressed="false" aria-label="切换为中文">中</button><span aria-hidden="true">/</span><button type="button" data-set-language="en" lang="en" aria-pressed="true" aria-label="Switch to English">EN</button></div><button class="map-trigger" type="button" aria-haspopup="dialog" aria-controls="site-map" aria-label="打开全站地图" data-label-zh="打开全站地图" data-label-en="Open site map"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><rect x="3" y="15" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/></svg><kbd aria-hidden="true">/</kbd></button></div>
+</header>
+<dialog id="site-map" class="site-map" aria-labelledby="map-title">
+  <div class="map-head"><p class="eyebrow"><span data-lang="zh" lang="zh-CN">选择下一站</span><span data-lang="en" lang="en">Choose your next stop</span></p><button class="map-close" type="button" aria-label="关闭全站地图" data-label-zh="关闭全站地图" data-label-en="Close site map">×</button></div>
+  <h2 id="map-title"><span data-lang="zh" lang="zh-CN">探索地图</span><span data-lang="en" lang="en">The exploration map.</span></h2>
+  <div class="map-links">
+    <a class="map-link" href="../../index.html"><span class="map-number">01</span><div><strong><span data-lang="zh" lang="zh-CN">首页</span><span data-lang="en" lang="en">Home</span></strong><small><span data-lang="zh" lang="zh-CN">从好奇心出发</span><span data-lang="en" lang="en">Start with curiosity</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../profile.html"><span class="map-number">02</span><div><strong><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">About</span></strong><small><span data-lang="zh" lang="zh-CN">背景、兴趣与工具</span><span data-lang="en" lang="en">Background, interests & tools</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../notes.html" aria-current="page"><span class="map-number">03</span><div><strong><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">Notes</span></strong><small><span data-lang="zh" lang="zh-CN">留下思考的轨迹</span><span data-lang="en" lang="en">A trail of thoughts</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+    <a class="map-link" href="../../contact.html"><span class="map-number">04</span><div><strong><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">Contact</span></strong><small><span data-lang="zh" lang="zh-CN">让新的连接发生</span><span data-lang="en" lang="en">Make a new connection</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+  </div>
+  <a class="map-github" href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a><span class="map-hint">Press / to open</span>
+</dialog>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<main class="main note-main" id="main" tabindex="-1">
+  <div class="note-breadcrumb" data-entrance><a href="../../notes.html"><span aria-hidden="true">←</span> <span data-lang="zh" lang="zh-CN">全部笔记</span><span data-lang="en" lang="en">All notes</span></a><span>MARKDOWN / itzjgk/memo</span></div>
+  <header class="note-header" data-entrance>
+    <p class="eyebrow"><span data-lang="zh" lang="zh-CN">信息技术</span><span data-lang="en" lang="en">Information technology</span></p>
+    <h1>信息技术笔记框架结构</h1>
+    <div class="note-byline"><span class="note-format">MD</span><span data-reading-time></span></div>
+  </header>
+  <div class="note-layout" data-reveal>
+    <article class="markdown-body" id="note-content" lang="zh-CN" data-markdown-source="memo.md" data-reading-minutes="2" aria-busy="true">
+      <div class="note-loading"><span class="status-dot"></span><span data-lang="zh" lang="zh-CN">正在渲染 Markdown…</span><span data-lang="en" lang="en">Rendering Markdown…</span></div>
+    </article>
+    <aside class="note-sidebar" aria-label="笔记工具" data-label-zh="笔记工具" data-label-en="Note tools">
+      <details class="note-toc" id="note-toc" open><summary><span data-lang="zh" lang="zh-CN">本页目录</span><span data-lang="en" lang="en">On this page</span><span class="toc-count" id="toc-count"></span></summary><nav id="toc-links"></nav></details>
+      <a class="note-source" href="memo.md" target="_blank" rel="noopener"><span>&lt;/&gt;</span><span data-lang="zh" lang="zh-CN">查看 Markdown 原文</span><span data-lang="en" lang="en">View Markdown source</span><span aria-hidden="true">↗</span></a>
+    </aside>
+  </div>
+  <noscript><p class="note-error">请启用 JavaScript 以渲染 Markdown，或直接打开上方的 Markdown 原文。 / Enable JavaScript to render this note, or open the Markdown source above.</p></noscript>
+  <nav class="note-pagination" aria-label="相邻笔记" data-label-zh="相邻笔记" data-label-en="Adjacent notes"><span class="note-page-disabled"></span><span class="note-page-disabled"></span></nav>
+  <footer class="site-footer"><span>© 2026 dmcnczy · <span data-lang="zh" lang="zh-CN">保持好奇</span><span data-lang="en" lang="en">Stay curious</span></span><div class="footer-links"><a href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/dmcnczy2006/dmcnczy2006.github.io" target="_blank" rel="noopener noreferrer"><span data-lang="zh" lang="zh-CN">查看源码</span><span data-lang="en" lang="en">View source</span></a></div></footer>
+</main>
+</body>
+</html>

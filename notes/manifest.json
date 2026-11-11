@@ -1,0 +1,82 @@
+{
+  "generatedBy": "scripts/generate-notes.mjs",
+  "notes": [
+    {
+      "path": "itzjgk/note_1",
+      "url": "notes/itzjgk/note_1.html",
+      "title": "1 引言",
+      "description": "欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考察形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外",
+      "date": "2025-04-17",
+      "minutes": 3,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "itzjgk/note_4",
+      "url": "notes/itzjgk/note_4.html",
+      "title": "4 Python 语言基础",
+      "description": "实际上，教材中已有详细的 Python 语言基础内容，覆盖了数据的输入、处理和输出。在笔记中重复这些内容并没有意义。本节将从 Python 函数 角度对 Python 语言基础作出进一步探讨。此外，本节将分享一些 Python 语言的技巧，它们可能在试卷中以陌生代码的形式出现。本节中会出现较多的超纲",
+      "date": "",
+      "minutes": 12,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "itzjgk/note_5",
+      "url": "notes/itzjgk/note_5.html",
+      "title": "5 Python 应用",
+      "description": "必修一、必修二教材中对很多 Python 的应用作了讲解，具体有 pandas、jieba、matplotlib、re、flask 和 sqlite3 等。这些 Python 库使得“编程解决问题”不只是简单的字符串输入与输出，而可以以图表、数据库，乃至网页界面、硬件与现实的交互形式呈现，大大拓宽了",
+      "date": "",
+      "minutes": 6,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "itzjgk/note_6",
+      "url": "notes/itzjgk/note_6.html",
+      "title": "6 信息系统与应用（上）",
+      "description": "高考考察的内容和形式都在不断变化，但信息系统与应用始终是其中的重难点。现实世界中，通信、电力、金融等基础性系统都由信息系统支撑，因此学习信息系统相关的理论和实践对我们来说是非常重要的。高二的“信息系统搭建”实践活动是一次非常好的机会，有助于加深对信息系统搭建的理解，从而更轻松地应对考试。",
+      "date": "",
+      "minutes": 14,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "itzjgk/note_7",
+      "url": "notes/itzjgk/note_7.html",
+      "title": "7 信息系统与应用（下）",
+      "description": "下面继续介绍信息系统的搭建与应用。",
+      "date": "",
+      "minutes": 6,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "itzjgk/note_14",
+      "url": "notes/itzjgk/note_14.html",
+      "title": "抽象数据类型 (ADT)",
+      "description": "dmcnczy Markdown note",
+      "date": "",
+      "minutes": 1,
+      "categoryZh": "信息技术",
+      "categoryEn": "Information technology",
+      "categoryOrder": 1
+    },
+    {
+      "path": "environ/note_1",
+      "url": "notes/environ/note_1.html",
+      "title": "大气污染背景下空气质量模型的应用与创新简述",
+      "description": "梳理大气污染的复杂特征、空气质量模型的类型与应用，以及模型创新的方向。",
+      "date": "2025-04-18",
+      "minutes": 31,
+      "categoryZh": "环境科学与工程",
+      "categoryEn": "Environmental science & engineering",
+      "categoryOrder": 2
+    }
+  ]
+}

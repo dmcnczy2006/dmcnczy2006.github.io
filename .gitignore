@@ -172,3 +172,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Node dependencies (renderer assets are vendored in js/vendor and css/fonts)
+node_modules/
+
+# Local browser-validation screenshots
+.validation/
