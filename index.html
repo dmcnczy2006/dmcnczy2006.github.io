@@ -1,41 +1,363 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The personal site of dmcnczy: an environmental science student at Peking University exploring AI, scientific computing, and open-source tools." data-zh="dmcnczy 的个人主页：北京大学环境科学学生，探索 AI、科学计算与开源工具。" data-en="The personal site of dmcnczy: an environmental science student at Peking University exploring AI, scientific computing, and open-source tools.">
-  <meta name="author" content="dmcnczy">
-  <meta name="theme-color" content="#090e13">
-  <title>dmcnczy · Home</title>
-  <link rel="icon" href="favicon.ico">
-  <script src="js/language.js?v=20261108c"></script>
-  <link rel="stylesheet" href="css/site.css?v=20261124a">
-  <script defer src="js/vendor/gsap.min.js"></script>
-  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
-  <script defer src="js/site.js?v=20261108c"></script>
-  <noscript><style>.language-switch,.map-trigger{display:none!important}</style></noscript>
-</head>
-<body class="page-home" data-title-zh="dmcnczy · 首页" data-title-en="dmcnczy · Home">
-<a class="skip-link" href="#main"><span data-lang="zh" lang="zh-CN">跳到正文</span><span data-lang="en" lang="en">Skip to content</span></a>
-<header class="topbar">
-<a class="brand" href="index.html" aria-label="dmcnczy 首页" data-label-zh="dmcnczy 首页" data-label-en="dmcnczy home"><span class="brand-mark" aria-hidden="true"><span></span></span><span>dmcnczy<span class="brand-dot">_</span></span></a>
-<div class="top-actions"><div class="language-switch" role="group" aria-label="语言" data-label-zh="语言" data-label-en="Language"><button type="button" data-set-language="zh" lang="zh-CN" aria-pressed="false" aria-label="切换为中文">中</button><span aria-hidden="true">/</span><button type="button" data-set-language="en" lang="en" aria-pressed="true" aria-label="Switch to English">EN</button></div><button class="map-trigger" type="button" aria-haspopup="dialog" aria-controls="site-map" aria-label="打开全站地图" data-label-zh="打开全站地图" data-label-en="Open site map"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6"/><rect x="15" y="3" width="6" height="6"/><rect x="3" y="15" width="6" height="6"/><rect x="15" y="15" width="6" height="6"/></svg><kbd aria-hidden="true">/</kbd></button></div></header>
-<dialog id="site-map" class="site-map" aria-labelledby="map-title"><div class="map-head"><p class="eyebrow"><span data-lang="zh" lang="zh-CN">选择下一站</span><span data-lang="en" lang="en">Choose your next stop</span></p><button class="map-close" type="button" aria-label="关闭全站地图" data-label-zh="关闭全站地图" data-label-en="Close site map">×</button></div><h2 id="map-title"><span data-lang="zh" lang="zh-CN">探索地图</span><span data-lang="en" lang="en">The exploration map.</span></h2><div class="map-links"><a class="map-link" href="index.html" aria-current="page"><span class="map-number">01</span><div><strong><span data-lang="zh" lang="zh-CN">首页</span><span data-lang="en" lang="en">Home</span></strong><small><span data-lang="zh" lang="zh-CN">从好奇心出发</span><span data-lang="en" lang="en">Start with curiosity</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><a class="map-link" href="profile.html"><span class="map-number">02</span><div><strong><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">About</span></strong><small><span data-lang="zh" lang="zh-CN">背景、兴趣与工具</span><span data-lang="en" lang="en">Background, interests & tools</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><a class="map-link" href="notes.html"><span class="map-number">03</span><div><strong><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">Notes</span></strong><small><span data-lang="zh" lang="zh-CN">留下思考的轨迹</span><span data-lang="en" lang="en">A trail of thoughts</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><a class="map-link" href="contact.html"><span class="map-number">04</span><div><strong><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">Contact</span></strong><small><span data-lang="zh" lang="zh-CN">让新的连接发生</span><span data-lang="en" lang="en">Make a new connection</span></small></div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></div><a class="map-github" href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a><span class="map-hint"><span data-lang="zh" lang="zh-CN">按 Esc 返回当前页面</span><span data-lang="en" lang="en">Press Esc to return</span></span></dialog>
-<div class="reading-progress" aria-hidden="true"><span></span></div>
-<main class="main" id="main" tabindex="-1"><section class="hero" aria-labelledby="slogan"><div class="hero-grid"><div class="hero-copy">
-<p class="eyebrow" data-entrance><span class="status-dot"></span>dmcnczy / <span data-lang="zh" lang="zh-CN">开发者 · 环境科学学生</span><span data-lang="en" lang="en">Developer · Environmental science student</span></p>
-<h1 id="slogan" data-entrance><span data-lang="zh" lang="zh-CN"><span class="slogan-line">在代码与自然之间，</span><span class="slogan-line accent">探索新的可能。</span></span><span data-lang="en" lang="en"><span class="slogan-line">Exploring new possibilities</span><span class="slogan-line accent">where code meets nature.</span></span></h1>
-<p class="hero-description" data-entrance><span data-lang="zh" lang="zh-CN">探索 AI、科学计算，以及自然带来的灵感。</span><span data-lang="en" lang="en">Exploring AI, scientific computing, and ideas inspired by nature.</span></p>
-<div class="hero-actions" data-entrance><a class="button button-primary" href="profile.html"><span data-lang="zh" lang="zh-CN">了解我</span><span data-lang="en" lang="en">About me</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="button button-secondary" href="notes.html"><span data-lang="zh" lang="zh-CN">阅读笔记</span><span data-lang="en" lang="en">Read my notes</span><svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
-</div><nav class="orbit-scene" data-entrance aria-label="页面导航" data-label-zh="页面导航" data-label-en="Explore the site">
-<div class="orbit-grid" aria-hidden="true"></div>
-<svg class="orbit-svg" viewBox="0 0 520 520" aria-hidden="true"><defs><radialGradient id="halo-fill"><stop offset="0" stop-color="#a4f3d4" stop-opacity=".09"/><stop offset=".65" stop-color="#a4f3d4" stop-opacity=".025"/><stop offset="1" stop-color="#a4f3d4" stop-opacity="0"/></radialGradient><linearGradient id="halo-stroke" x1="80" y1="80" x2="440" y2="440" gradientUnits="userSpaceOnUse"><stop stop-color="#a4f3d4" stop-opacity=".15"/><stop offset=".5" stop-color="#cbffeb"/><stop offset="1" stop-color="#6dbfa5" stop-opacity=".2"/></linearGradient></defs><circle class="halo-disc" cx="260" cy="260" r="150" fill="url(#halo-fill)"/><g class="orbit-static"><circle cx="260" cy="260" r="196" opacity=".45"/><circle cx="260" cy="260" r="158" opacity=".6"/><circle cx="260" cy="260" r="112" opacity=".42"/></g><g class="orbit-track"><ellipse cx="260" cy="260" rx="214" ry="82" transform="rotate(-28 260 260)"/></g><g class="orbit-spinner"><circle cx="260" cy="260" r="178" stroke="url(#halo-stroke)" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="205 914"/><circle cx="260" cy="260" r="136" opacity=".45" stroke-linecap="round" stroke-dasharray="60 794"/><circle class="orbit-node" cx="438" cy="260" r="4"/></g></svg>
-<div class="orbit-core" aria-hidden="true"><span>d<span class="core-dot">.</span></span><small>CODE × NATURE</small></div>
-<a class="orbit-label label-code" href="profile.html"><span class="tiny-cross" aria-hidden="true">+</span><span data-lang="zh" lang="zh-CN">关于</span><span data-lang="en" lang="en">ABOUT</span></a><a class="orbit-label label-ai" href="notes.html"><span class="tiny-cross" aria-hidden="true">+</span><span data-lang="zh" lang="zh-CN">笔记</span><span data-lang="en" lang="en">NOTES</span></a><a class="orbit-label label-earth" href="contact.html"><span class="tiny-cross" aria-hidden="true">+</span><span data-lang="zh" lang="zh-CN">联系</span><span data-lang="en" lang="en">CONTACT</span></a>
-<div class="orbit-caption"><span class="status-dot"></span><span data-lang="zh" lang="zh-CN">好奇心，始终在线。</span><span data-lang="en" lang="en">Curiosity, always in orbit.</span></div></nav></div></section><div class="home-grid home-minimal" id="about">
-<section class="content-section" data-reveal><div class="section-heading"><h2 class="section-title"><span data-lang="zh" lang="zh-CN">关于我</span><span data-lang="en" lang="en">A little about me</span></h2><span class="section-number">/01</span></div><p class="body-copy"><span data-lang="zh" lang="zh-CN">在北京大学学习环境科学，也用代码做有趣的工具。</span><span data-lang="en" lang="en">Environmental science student at Peking University, building curious tools with code.</span></p></section>
-<section class="content-section" data-reveal><div class="section-heading"><h2 class="section-title"><span data-lang="zh" lang="zh-CN">正在探索</span><span data-lang="en" lang="en">Currently exploring</span></h2><span class="section-number">/02</span></div><div class="focus-box"><p><strong>AI & LLMs</strong><br><span data-lang="zh" lang="zh-CN">交互智能体、AI4S 与更安全的 AI 体验。</span><span data-lang="en" lang="en">Interactive agents, AI4S, and safer AI experiences.</span></p><p><strong>PIML & Symbolic Regression</strong><br><span data-lang="zh" lang="zh-CN">用计算方法探索环境科学问题。</span><span data-lang="en" lang="en">Computational methods for environmental science.</span></p></div></section>
-<aside class="home-aside"><section class="panel collaborate-panel" data-reveal><p class="eyebrow"><span data-lang="zh" lang="zh-CN">一起做点有趣的事</span><span data-lang="en" lang="en">Let’s build something</span></p><h2><span data-lang="zh" lang="zh-CN">交流与合作</span><span data-lang="en" lang="en">Ideas welcome.</span></h2><p><span data-lang="zh" lang="zh-CN">有新奇的想法？欢迎一起实现。</span><span data-lang="en" lang="en">Have a curious idea? Let’s make it happen.</span></p><a class="text-link" href="mailto:dmcnczy@163.com">dmcnczy@163.com<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></section></aside></div>
-<footer class="site-footer"><span>© 2026 dmcnczy · <span data-lang="zh" lang="zh-CN">保持好奇</span><span data-lang="en" lang="en">Stay curious</span></span><div class="footer-links"><a href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://github.com/dmcnczy2006/dmcnczy2006.github.io" target="_blank" rel="noopener noreferrer"><span data-lang="zh" lang="zh-CN">查看源码</span><span data-lang="en" lang="en">View source</span></a><a href="https://www.tooplate.com/view/2135-mini-finance" target="_blank" rel="noopener noreferrer"><span data-lang="zh" lang="zh-CN">原始模板：Tooplate</span><span data-lang="en" lang="en">Original template: Tooplate</span></a></div></footer></main>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="The personal site of dmcnczy: an environmental science student at Peking University exploring AI, scientific computing, and open-source tools."
+      data-zh="dmcnczy 的个人主页：北京大学环境科学学生，探索 AI、科学计算与开源工具。"
+      data-en="The personal site of dmcnczy: an environmental science student at Peking University exploring AI, scientific computing, and open-source tools."
+    >
+    <meta name="author" content="dmcnczy">
+    <meta name="theme-color" content="#090e13">
+    <title>dmcnczy · Home</title>
+    <link rel="icon" href="favicon.ico">
+    <script src="js/language.js?v=20261108c"></script>
+    <link rel="stylesheet" href="css/site.css?v=20261124a">
+    <script defer src="js/vendor/gsap.min.js"></script>
+    <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+    <script defer src="js/site.js?v=20261108c"></script>
+    <noscript>
+      <style>.language-switch,.map-trigger{display:none!important}</style>
+    </noscript>
+  </head>
+  <body class="page-home" data-title-zh="dmcnczy · 首页" data-title-en="dmcnczy · Home">
+    <a class="skip-link" href="#main">
+      <span data-lang="zh" lang="zh-CN">跳到正文</span>
+      <span data-lang="en" lang="en">Skip to content</span>
+    </a>
+    <header class="topbar">
+      <a
+        class="brand"
+        href="index.html"
+        aria-label="dmcnczy 首页"
+        data-label-zh="dmcnczy 首页"
+        data-label-en="dmcnczy home"
+      >
+        <span class="brand-mark" aria-hidden="true">
+          <span></span>
+        </span>
+        <span>dmcnczy<span class="brand-dot">_</span></span>
+      </a>
+      <div class="top-actions">
+        <div class="language-switch" role="group" aria-label="语言" data-label-zh="语言" data-label-en="Language">
+          <button type="button" data-set-language="zh" lang="zh-CN" aria-pressed="false" aria-label="切换为中文">中</button>
+          <span aria-hidden="true">/</span>
+          <button
+            type="button"
+            data-set-language="en"
+            lang="en"
+            aria-pressed="true"
+            aria-label="Switch to English"
+          >EN</button>
+        </div>
+        <button
+          class="map-trigger"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="site-map"
+          aria-label="打开全站地图"
+          data-label-zh="打开全站地图"
+          data-label-en="Open site map"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="6" height="6"/>
+            <rect x="15" y="3" width="6" height="6"/>
+            <rect x="3" y="15" width="6" height="6"/>
+            <rect x="15" y="15" width="6" height="6"/>
+          </svg>
+          <kbd aria-hidden="true">/</kbd>
+        </button>
+      </div>
+    </header>
+    <dialog id="site-map" class="site-map" aria-labelledby="map-title">
+      <div class="map-head">
+        <p class="eyebrow">
+          <span data-lang="zh" lang="zh-CN">选择下一站</span>
+          <span data-lang="en" lang="en">Choose your next stop</span>
+        </p>
+        <button
+          class="map-close"
+          type="button"
+          aria-label="关闭全站地图"
+          data-label-zh="关闭全站地图"
+          data-label-en="Close site map"
+        >×</button>
+      </div>
+      <h2 id="map-title">
+        <span data-lang="zh" lang="zh-CN">探索地图</span>
+        <span data-lang="en" lang="en">The exploration map.</span>
+      </h2>
+      <div class="map-links">
+        <a class="map-link" href="index.html" aria-current="page">
+          <span class="map-number">01</span>
+          <div>
+            <strong>
+              <span data-lang="zh" lang="zh-CN">首页</span>
+              <span data-lang="en" lang="en">Home</span>
+            </strong>
+            <small>
+              <span data-lang="zh" lang="zh-CN">从好奇心出发</span>
+              <span data-lang="en" lang="en">Start with curiosity</span>
+            </small>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14m-5-5 5 5-5 5"/>
+          </svg>
+        </a>
+        <a class="map-link" href="profile.html">
+          <span class="map-number">02</span>
+          <div>
+            <strong>
+              <span data-lang="zh" lang="zh-CN">关于</span>
+              <span data-lang="en" lang="en">About</span>
+            </strong>
+            <small>
+              <span data-lang="zh" lang="zh-CN">背景、兴趣与工具</span>
+              <span data-lang="en" lang="en">Background, interests & tools</span>
+            </small>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14m-5-5 5 5-5 5"/>
+          </svg>
+        </a>
+        <a class="map-link" href="notes.html">
+          <span class="map-number">03</span>
+          <div>
+            <strong>
+              <span data-lang="zh" lang="zh-CN">笔记</span>
+              <span data-lang="en" lang="en">Notes</span>
+            </strong>
+            <small>
+              <span data-lang="zh" lang="zh-CN">留下思考的轨迹</span>
+              <span data-lang="en" lang="en">A trail of thoughts</span>
+            </small>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14m-5-5 5 5-5 5"/>
+          </svg>
+        </a>
+        <a class="map-link" href="contact.html">
+          <span class="map-number">04</span>
+          <div>
+            <strong>
+              <span data-lang="zh" lang="zh-CN">联系</span>
+              <span data-lang="en" lang="en">Contact</span>
+            </strong>
+            <small>
+              <span data-lang="zh" lang="zh-CN">让新的连接发生</span>
+              <span data-lang="en" lang="en">Make a new connection</span>
+            </small>
+          </div>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14m-5-5 5 5-5 5"/>
+          </svg>
+        </a>
+      </div>
+      <a class="map-github" href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+      <span class="map-hint">
+        <span data-lang="zh" lang="zh-CN">按 Esc 返回当前页面</span>
+        <span data-lang="en" lang="en">Press Esc to return</span>
+      </span>
+    </dialog>
+    <div class="reading-progress" aria-hidden="true">
+      <span></span>
+    </div>
+    <main class="main" id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="slogan">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-entrance><span class="status-dot"></span>dmcnczy / <span data-lang="zh" lang="zh-CN">开发者 · 环境科学学生</span><span data-lang="en" lang="en">Developer · Environmental science student</span></p>
+            <h1 id="slogan" data-entrance>
+              <span data-lang="zh" lang="zh-CN">
+                <span class="slogan-line">在代码与自然之间，</span>
+                <span class="slogan-line accent">探索新的可能。</span>
+              </span>
+              <span data-lang="en" lang="en">
+                <span class="slogan-line">Exploring new possibilities</span>
+                <span class="slogan-line accent">where code meets nature.</span>
+              </span>
+            </h1>
+            <p class="hero-description" data-entrance>
+              <span data-lang="zh" lang="zh-CN">探索 AI、科学计算，以及自然带来的灵感。</span>
+              <span data-lang="en" lang="en">Exploring AI, scientific computing, and ideas inspired by nature.</span>
+            </p>
+            <div class="hero-actions" data-entrance>
+              <a class="button button-primary" href="profile.html">
+                <span data-lang="zh" lang="zh-CN">了解我</span>
+                <span data-lang="en" lang="en">About me</span>
+                <svg class="icon " viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+              <a class="button button-secondary" href="notes.html">
+                <span data-lang="zh" lang="zh-CN">阅读笔记</span>
+                <span data-lang="en" lang="en">Read my notes</span>
+                <svg class="icon " viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <nav
+            class="orbit-scene"
+            data-entrance
+            aria-label="页面导航"
+            data-label-zh="页面导航"
+            data-label-en="Explore the site"
+          >
+            <div class="orbit-grid" aria-hidden="true"></div>
+            <svg class="orbit-svg" viewBox="0 0 520 520" aria-hidden="true">
+              <defs>
+                <radialGradient id="halo-fill">
+                  <stop offset="0" stop-color="#a4f3d4" stop-opacity=".09"/>
+                  <stop offset=".65" stop-color="#a4f3d4" stop-opacity=".025"/>
+                  <stop offset="1" stop-color="#a4f3d4" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient
+                  id="halo-stroke"
+                  x1="80"
+                  y1="80"
+                  x2="440"
+                  y2="440"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop stop-color="#a4f3d4" stop-opacity=".15"/>
+                  <stop offset=".5" stop-color="#cbffeb"/>
+                  <stop offset="1" stop-color="#6dbfa5" stop-opacity=".2"/>
+                </linearGradient>
+              </defs>
+              <circle class="halo-disc" cx="260" cy="260" r="150" fill="url(#halo-fill)"/>
+              <g class="orbit-static">
+                <circle cx="260" cy="260" r="196" opacity=".45"/>
+                <circle cx="260" cy="260" r="158" opacity=".6"/>
+                <circle cx="260" cy="260" r="112" opacity=".42"/>
+              </g>
+              <g class="orbit-track">
+                <ellipse cx="260" cy="260" rx="214" ry="82" transform="rotate(-28 260 260)"/>
+              </g>
+              <g class="orbit-spinner">
+                <circle
+                  cx="260"
+                  cy="260"
+                  r="178"
+                  stroke="url(#halo-stroke)"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-dasharray="205 914"
+                />
+                <circle
+                  cx="260"
+                  cy="260"
+                  r="136"
+                  opacity=".45"
+                  stroke-linecap="round"
+                  stroke-dasharray="60 794"
+                />
+                <circle class="orbit-node" cx="438" cy="260" r="4"/>
+              </g>
+            </svg>
+            <div class="orbit-core" aria-hidden="true">
+              <span>d<span class="core-dot">.</span></span>
+              <small>CODE × NATURE</small>
+            </div>
+            <a class="orbit-label label-code" href="profile.html">
+              <span class="tiny-cross" aria-hidden="true">+</span>
+              <span data-lang="zh" lang="zh-CN">关于</span>
+              <span data-lang="en" lang="en">ABOUT</span>
+            </a>
+            <a class="orbit-label label-ai" href="notes.html">
+              <span class="tiny-cross" aria-hidden="true">+</span>
+              <span data-lang="zh" lang="zh-CN">笔记</span>
+              <span data-lang="en" lang="en">NOTES</span>
+            </a>
+            <a class="orbit-label label-earth" href="contact.html">
+              <span class="tiny-cross" aria-hidden="true">+</span>
+              <span data-lang="zh" lang="zh-CN">联系</span>
+              <span data-lang="en" lang="en">CONTACT</span>
+            </a>
+            <div class="orbit-caption">
+              <span class="status-dot"></span>
+              <span data-lang="zh" lang="zh-CN">好奇心，始终在线。</span>
+              <span data-lang="en" lang="en">Curiosity, always in orbit.</span>
+            </div>
+          </nav>
+        </div>
+      </section>
+      <div class="home-grid home-minimal" id="about">
+        <section class="content-section" data-reveal>
+          <div class="section-heading">
+            <h2 class="section-title">
+              <span data-lang="zh" lang="zh-CN">关于我</span>
+              <span data-lang="en" lang="en">A little about me</span>
+            </h2>
+            <span class="section-number">/01</span>
+          </div>
+          <p class="body-copy">
+            <span data-lang="zh" lang="zh-CN">在北京大学学习环境科学，也用代码做有趣的工具。</span>
+            <span data-lang="en" lang="en">Environmental science student at Peking University, building curious tools with code.</span>
+          </p>
+        </section>
+        <section class="content-section" data-reveal>
+          <div class="section-heading">
+            <h2 class="section-title">
+              <span data-lang="zh" lang="zh-CN">正在探索</span>
+              <span data-lang="en" lang="en">Currently exploring</span>
+            </h2>
+            <span class="section-number">/02</span>
+          </div>
+          <div class="focus-box">
+            <p>
+              <strong>AI & Agents</strong>
+              <br>
+              <span data-lang="zh" lang="zh-CN">交互智能体、AI4S 与更安全的 AI 体验。</span>
+              <span data-lang="en" lang="en">Interactive agents, AI4S, and safer AI experiences.</span>
+            </p>
+            <p>
+              <strong>Physics Informed Machine Learning</strong>
+              <br>
+              <span data-lang="zh" lang="zh-CN">用计算方法探索环境科学问题。</span>
+              <span data-lang="en" lang="en">Computational methods for environmental science.</span>
+            </p>
+          </div>
+        </section>
+        <aside class="home-aside">
+          <section class="panel collaborate-panel" data-reveal>
+            <p class="eyebrow">
+              <span data-lang="zh" lang="zh-CN">一起做点有趣的事</span>
+              <span data-lang="en" lang="en">Let’s build something</span>
+            </p>
+            <h2>
+              <span data-lang="zh" lang="zh-CN">交流与合作</span>
+              <span data-lang="en" lang="en">Ideas welcome.</span>
+            </h2>
+            <p>
+              <span data-lang="zh" lang="zh-CN">有新奇的想法？欢迎一起实现。</span>
+              <span data-lang="en" lang="en">Have a curious idea? Let’s make it happen.</span>
+            </p>
+            <a class="text-link" href="mailto:dmcnczy@163.com">dmcnczy@163.com<svg class="icon " viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </section>
+        </aside>
+      </div>
+      <footer class="site-footer">
+        <span>© 2026 dmcnczy · <span data-lang="zh" lang="zh-CN">保持好奇</span><span data-lang="en" lang="en">Stay curious</span></span>
+        <div class="footer-links">
+          <a href="https://github.com/dmcnczy2006" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a
+            href="https://github.com/dmcnczy2006/dmcnczy2006.github.io"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-lang="zh" lang="zh-CN">查看源码</span>
+            <span data-lang="en" lang="en">View source</span>
+          </a>
+          <a href="https://www.tooplate.com/view/2135-mini-finance" target="_blank" rel="noopener noreferrer">
+            <span data-lang="zh" lang="zh-CN">原始模板：Tooplate</span>
+            <span data-lang="en" lang="en">Original template: Tooplate</span>
+          </a>
+        </div>
+      </footer>
+    </main>
+  </body>
 </html>

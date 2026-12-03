@@ -75,14 +75,24 @@ async function markdownFiles(directory) {
   return files;
 }
 function fill(tokens) {
-  return template.replace(/\{\{(\w+)\}\}/g, (_, key) => tokens[key] ?? '');
+  return template.replace(/(^ *)?\{\{(\w+)\}\}/gm, (_, indent, key) => {
+    const value = tokens[key] ?? '';
+    return indent && value ? value.split('\n').map(line => indent + line).join('\n') : value;
+  });
 }
 function paginationLink(note, rootPrefix, direction) {
   if (!note) return `<span class="note-page-disabled"></span>`;
   const labelZh = direction === 'previous' ? '上一篇' : '下一篇';
   const labelEn = direction === 'previous' ? 'Previous' : 'Next';
   const arrow = direction === 'previous' ? '←' : '→';
-  return `<a class="note-page-link note-page-${direction}" href="${rootPrefix}${note.url}"><small><span data-lang="zh" lang="zh-CN">${labelZh}</span><span data-lang="en" lang="en">${labelEn}</span></small><strong>${escapeHtml(note.title)}</strong><span aria-hidden="true">${arrow}</span></a>`;
+  return `<a class="note-page-link note-page-${direction}" href="${rootPrefix}${note.url}">
+  <small>
+    <span data-lang="zh" lang="zh-CN">${labelZh}</span>
+    <span data-lang="en" lang="en">${labelEn}</span>
+  </small>
+  <strong>${escapeHtml(note.title)}</strong>
+  <span aria-hidden="true">${arrow}</span>
+</a>`;
 }
 
 const files = await markdownFiles(notesRoot);
