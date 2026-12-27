@@ -1,6 +1,6 @@
 # 6 信息系统与应用（上）
 
-高考考察的内容和形式都在不断变化，但信息系统与应用始终是其中的重难点。现实世界中，通信、电力、金融等基础性系统都由信息系统支撑，因此学习信息系统相关的理论和实践对我们来说是非常重要的。高二的“信息系统搭建”实践活动是一次非常好的机会，有助于加深对信息系统搭建的理解，从而更轻松地应对考试。
+高考考查的内容和形式都在不断变化，但信息系统与应用始终是其中的重难点。现实世界中，通信、电力、金融等基础性系统都由信息系统支撑，因此学习信息系统相关的理论和实践对我们来说是非常重要的。高二的“信息系统搭建”实践活动是一次非常好的机会，有助于加深对信息系统搭建的理解，从而更轻松地应对考试。
 
 这篇笔记中的内容不能代替课本，更多是对知识点和考点的总结提升，以及对搭建信息系统实践活动的一些可能有用的指导。建议掌握课本中的理论和编程知识之后阅读。
 
@@ -14,19 +14,25 @@
 
 **硬件**是信息系统中 **“看得见摸得着”** 的组成部分。大到“神威·太湖之光”超级计算机，小到移动终端中微小的传感器，都属于硬件。
 
-计算机硬件
+**计算机硬件**包括运算器、控制器、存储器、输入设备和输出设备。请注意，这里有 5 个组成部分，刚才的信息系统也有 5 个组成要素。现在如果题目问“温度传感器属于信息系统的哪一个组成要素”，应该回答“硬件”还是“输入设备”？
 
 计算机大多采用**存储程序式体系结构**。请翻阅课本复习该结构下计算机的工作原理。
 
-**移动终端硬件**与计算机硬件大多相似，工作原理也与计算机基本相同，同时也具有“移动性”和“智能性”的突出特点。“智能性”在硬件上主要基于传感器的植入。手机的 “RAM” 与 “ROM” 概念与计算机有所不同，RAM 类似于计算机中的内存条，而 ROM 类似于计算机中的硬盘。例如某手机的参数为 “12GB + 512GB”，实际上就是 “12GB RAM + 512GB ROM”。
+建议大家看一下必修二图 2.1.11 中两种不同的箭头。假设我坐在机房电脑前输入两个数，要求计算机将它们相加并输出结果。要相加的两个数要存储，告诉计算机“把这两个数相加”的指令也要存储。控制器取出并分析指令，控制有关部件完成相应的操作，具体做加法的是运算器。现在回到刚才的问题，传感器在整个信息系统中属于**硬件**，按其在计算机硬件中所起的作用进一步分类，属于**输入设备**。
+
+手机参数中常见的“12 GB + 512 GB”，前者是运行内存的容量，后者是机身存储容量，可以分别和电脑的内存、硬盘作类比。有的商家将后者标为“ROM”，请大家不要据此认为拍进去的照片只能读，不能改了。
+
+**软件**分为系统软件和应用软件。在机房中搭建信息系统，电脑上安装的 Windows 操作系统、运行 Python 程序所用的 Python 解释器都属于系统软件。我们自己用 Python 编写的供同学们查询成绩的程序则属于应用软件。两者都可以和 Python 有关，分类时要看它们分别用来做什么。
+
+假如我把这套成绩查询系统连同电脑一起搬到了隔壁学校，隔壁学校的同学能直接用它查询自己的成绩吗？显然还缺少他们的**数据**。再假如我把电脑关在了办公室里，同学们又没有办法通过**通信网络**访问这台电脑，那么这一系统对于同学们来说还是形同虚设。
+
+至于**用户**，除了查成绩的同学，还有录入成绩的老师、管理这套系统的管理员等。不同用户对系统的需求不同，允许他们进行的操作也有所不同。这一点在后面设计用户登录功能的时候还会提到。
 
 ### 6.1.2 信息系统开发重点
 
 ![信息系统完整框图](images/6_1.png)
 
-上图是课本中给出的信息系统完整框图。需要注意的是，信息系统中的**数据流或信息流能且只能通过图中箭头方向传输**。这意味着，当我们在信息系统调试运行遇到问题时（**这是高考必考题**），必须首先依据上面框图**或考题中给出的系统框图**的箭头指向，逆向或顺向追踪数据流的传递路径，以此定位故障环节。
-
-具体而言，首先应检查箭头指向的硬件连接（如传感器、读卡器与主机的线路是否完好），其次验证软件层面的逻辑（如数据处理模块是否按既定规则执行，输出模块是否正常响应）。高考答题时，需结合框图箭头方向分析可能的信息中断点，并提出针对性解决方案（如修复硬件链路、调试程序逻辑或校验数据格式），这一过程务必体现“逐级排查”的逻辑，方能准确得分。
+上图是课本中给出的信息系统框图。做故障分析题时请同学们先看**题目给出的框图**，把出故障的地方用笔划掉，再沿着箭头走一遍。尤其要注意，设备甲把数据发给了设备乙，并不能据此断定设备乙还要给甲发送控制指令。这两件事要分别到题目中找依据。
 
 > 【例题 6.1】 某小组搭建水质监测系统，采集某水域溶解氧和 pH 的数据。智能终端每小时获取 3 次传感器数据，将 3 个数据的中位数通过 5G 模块上传至服务器。服务器检测异常时向管理员发送警示信息，并控制智能终端的指示灯闪烁。用户通过浏览器查看系统数据。请回答下列问题：
 
@@ -41,22 +47,20 @@
    C. 部分在智能终端完成，部分在服务器端完成  
    **答案：C**（智能终端计算中位数，服务器处理异常和存储数据）  
 
-3. **若智能终端的 5G 模块故障，可能引发的问题？（多选）**  
+3. **若智能终端和服务器之间仅通过该 5G 模块通信，该模块损坏，其他设备及线路均正常，以下哪些通信会直接中断？（多选）**
    A. 无法通过浏览器访问溶解氧历史数据  
    B. 智能终端无法传输 pH 数据至服务器  
    C. 服务器向智能终端传送控制信号失败  
    D. 服务器向管理员发送警示信息失败  
    **答案：B、C**（5G 模块负责终端与服务器的双向通信，故障将中断数据传输和控制信号）  
 
-- **故障定位逻辑**：  
-   - 紧扣**箭头方向**（第 1 小题给出的数据流路径），如 5G 模块用于终端与服务器的通信。  
-   - 分层排查思想：物理层（传感器、5G 模块）→ 数据层（中位数计算）→ 应用层（服务器告警）。  
+第 3 小题中 D 选项尤其值得一提。假设此时水质确实出了问题，管理员很可能收不到警示信息。但这是因为服务器连新采集的数据都没有收到。假如服务器根据上一小时的数据发出警示信息，智能终端的 5G 模块坏了，又有什么关系呢？
 
 ---
 
 ## 6.2 搭建信息系统的全过程
 
-搭建信息系统的全过程值得“一生铭记”。实际上的专业开发也遵循这样的过程：
+课本中将搭建信息系统的过程分为以下三个阶段。
 
 1. **前期准备**：需求分析、可行性分析、开发模式选择、概要设计和详细设计；
 2. **开发搭建**：硬件搭建、软件开发；
@@ -68,49 +72,35 @@
 
 ## 6.3 网络服务的搭建
 
-**Web 服务器** 在信息系统中处于非常重要的地位。它需要为客户端和智能终端提供网络服务，同时还需要连接信息系统中的数据库。
+我们在机房里选定一台电脑当服务器，记下它的 IP 地址，然后请隔壁的同学打开浏览器访问这台电脑。他能看到什么？
 
-Web 服务器的最重要的功能就是**网络服务**。就像一家手机专卖店需要为顾客提供手机销售、维修等服务，同时还要管理库存和销售记录一样，Web 服务器也需要为用户以及智能终端提供网络服务，并管理系统中的数据。而选定服务器、使用 Flask 搭建网络服务就好似手机专卖店的选址和装修。
-
-在前面我们已经明晰了服务器硬件相关知识。在搭建信息系统的实践中，我们一般选用机房的一台电脑作为服务器。这样，“选址”的任务就搞定了。难点在于使用系统软件和应用软件对这台服务器进行“装修”（**搭建网络服务应用**），使得服务器能够真正“开门迎客”。而这可以通过运行 Python 程序实现。
-
-在 Python 程序中，我们使用 `flask` 搭建一个网络服务框架。它是一个轻量级的 Web 应用框架，可以帮助我们快速构建网络服务。通过 `flask`，我们可以定义不同的路由（URL）来处理不同的网络请求，实现各种网络服务功能，比如用户注册、登录、数据查询、数据上传等。
-
-最新的高考题没有考 `flask` 的具体操作。但高考题或多或少地通过**理论题**的形式考查了 Web 服务器的**网络服务提供逻辑与访问方法**，且**容易拉开区分度**。仅仅“死记硬背” `flask` 的相关代码无法胜任此种题目。这里希望同学们掌握 `flask` 等网络服务功能的实现方法以及智能终端和用户端访问这些网络服务的方法，并付诸实践。这样，遇到这类题目时，大家可以直接运用自己搭建信息系统**写代码的经验回答理论题**，形成“降维打击”，轻松取得分数。
+恐怕什么也看不到。我们还没有告诉这台电脑，同学们来访问的时候应该给他们看些什么。下面就来用 Python 中的 `flask` 搭建网络服务。希望大家将后面的程序在机房里运行一下，尤其是试一试**有意写错某个地方**，看看浏览器中会有什么反应。
 
 ### 6.3.1 基础功能
 
-我们还是以手机专卖店做比方。客户进店首先需要通过语言（比如中文）明确它的地址和正确的出入口。而在网络中，Web 服务器也有相应的“语言”“地址”和“出入口”：
-
-- “语言”即 **网络协议**，如HTTP/HTTPS，就像先学会中文才能知道“北京市东城区王府井大街 138 号北京 APM 西北门”；
-
-- “地址”即 **IP 地址**，如 `192.168.43.1`；
-
-- “出入口”即 **端口号**，常用的有 `80`、`443`、`5000`、`5050`、`8000`、`8080` 等。
-
-用户通过 **URL**（Uniform Resource Locator，统一资源定位符）访问网络服务。他们需要通过网络协议（`flask` 默认使用 HTTP），找到 Web 服务器的地址和出入口：
+假设我们开了一家手机专卖店，有销售区、维修区。先将下面的网址分成三部分来看。
 
 ```
 http://192.168.43.1:8000
 ```
 
-类比：
+- `http` 指明使用的协议。
+- `192.168.43.1` 是假设的服务器 IP 地址，相当于这家店开在哪里。
+- `8000` 是端口号。同一台电脑可以同时提供多种服务，我们和顾客约定从 8000 号门进店。
 
-```
-【中文】我要去北京市东城区王府井大街 138 号北京 APM 西北门。
-```
+这就是一个 URL（Uniform Resource Locator，统一资源定位符）。如果使用 HTTP 而省略端口号，浏览器默认访问 80 端口。HTTPS 则默认访问 443 端口。
 
-知道了服务器的 IP 地址和端口号之后，就可以用 `flask` 启动网络服务了。当然，写给 Python 程序的 IP 地址可以是 `0.0.0.0`（自动识别计算机的 IP 地址）：
+知道了服务器的 IP 地址和端口号之后，就可以用 `flask` 启动网络服务了。写给服务器程序的 IP 地址可以是 `0.0.0.0`，表示在本机所有 IPv4 网络接口上监听。请注意，其他同学在浏览器中访问时，仍然需要填写服务器在该局域网中的实际 IP 地址。
 
 ```python
 from flask import Flask
-app = Flask(__name__)  # 创建服务主机
+app = Flask(__name__)  # 创建 Flask 应用
 
-if name == "__main__":
-    app.run(host="0.0.0.0", port=8000, debug=True)  # 启动服务
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=8000)  # 启动服务
 ```
 
-只要一台计算机上，这个 Python 程序一直在运行，那么这台计算机一直在为外界提供网络服务。
+这个程序启动以后，在本机访问 `http://127.0.0.1:8000/`，同学们大概会看到一个很大的“Not Found”。这是好消息，至少已经有程序在这个端口上答复我们了！至于为什么找不到页面，请继续往下看。下面用的是开发服务器，供机房内实验使用。
 
 客户进店后需要明确销售区、维修区等功能分区，而 Web 服务器则需要通过定义不同的**路由**来划分不同功能模块。如可以定义路由 `/sell` 表示销售区， `/repair` 表示维修区，等等。
 
@@ -120,29 +110,23 @@ if name == "__main__":
 http://192.168.43.1:8000/sell
 ```
 
-类比：
-
-```
-【中文】我要去北京市东城区王府井大街 138 号北京 APM 西北门，找销售区。
-```
-
 使用 `flask` 时，可通过 `@app.route()` **装饰器**创建路由，每个路由对应特定 URL 路径的请求处理。所谓“装饰器”，装饰的是一个自定义函数（`def`），这个函数需要**紧跟** `@app.route()` 装饰器：
 
 ```python
 from flask import Flask
-app = Flask(__name__)  # 创建服务主机
+app = Flask(__name__)
 
 @app.route("/sell")  # 销售区
 def sell_area():  # 函数名称可以任取
     return "欢迎买手机，钱包掏出来"
 
-if name == "__main__":
-    app.run(host="0.0.0.0", port=8000, debug=True)  # 启动服务
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=8000)  # 启动服务
 ```
 
 这样，当网络服务开启，用户用浏览器访问 `http://192.168.43.1:8000/sell` 时，浏览器上就会显示一行字：“欢迎买手机，钱包掏出来”。
 
-也可以为 `http://192.168.43.1:8000` 创建一个**默认路由**或**主路由**（`/`）：
+也可以为 `http://192.168.43.1:8000` 创建一个**根路径**（`/`）对应的路由。请将下面这几行加在 `app.run` 所在的 `if` 语句**之前**，重新运行程序。
 
 ```python
 @app.route("/")  # 主路由
@@ -150,9 +134,7 @@ def index():  # 函数名称可以任取
     return "欢迎光临"
 ```
 
-这样，当网络服务开启，用户用浏览器访问 `http://192.168.43.1:8000` 时，浏览器上就会显示一行字：（**请大家自行思考**）。
-
-更专业一点：基础功能的核心在于**请求响应机制**。当客户端（如浏览器或智能终端）发送**请求**时，服务器像自动应答机般执行三步操作：**解析请求 → 匹配预设路由对应的函数 → 返回函数计算结果**。前面的“欢迎买手机，钱包掏出来”以及“欢迎光临”，都遵循这个逻辑。
+现在再去访问刚才显示“Not Found”的那个网址，应该可以看到“欢迎光临”了。`/sell` 和 `/` 这两个请求到了**同一台电脑的同一个端口**，Flask 却根据请求的路径分别调用了 `sell_area` 和 `index` 两个函数。这是 **第 3 节** 中的路由器替我们做的吗？
 
 下面给出一个完整的 `flask` 网络服务示例。其中拓展了**带参数的服务接口**，有真实开发需要的可以了解，对于考试不必掌握。
 
@@ -164,7 +146,7 @@ app = Flask(__name__)
 # 基础服务接口
 @app.route('/')  # 主控按钮
 def service_home():
-    return "智能家居控制中心 \n 可用接口：/light /temperature"
+    return "智能家居控制中心 \n 可用接口：/light /temperature/房间名"
 
 # 设备状态查询接口
 @app.route('/light')  # 灯光控制按钮
@@ -182,22 +164,22 @@ def get_temperature(room):
         return "暂无数据"
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8000, debug=True)  # 启动服务
+    app.run(host='0.0.0.0', port=8000)  # 启动服务
 ```
 
 运行测试（假设提供网络服务的 Web 服务器的 IP 地址是 `10.3.42.110`）：
 
-- 通过手机（和运行 `flask` 程序的计算机处于同一局域网）访问 `http://10.3.42.110:8000` 可以看到下面结果：
+- 通过手机（和运行 `flask` 程序的计算机处于同一局域网）访问 `http://10.3.42.110:8000` 可以看到类似下图的结果。图中的 `/temperature` 后面还要补上房间名。
 
 ![flask_example_1](images/6_2.jpg)
 
 - 访问 `http://10.3.42.110:8000/light` 获取灯光状态；
-- 访问 `http://10.3.42.110:8000/temperature/卧室` 显示动态参数处理结果，即卧室的实时温度；
+- 访问 `http://10.3.42.110:8000/temperature/卧室` 显示动态参数处理结果，即卧室的模拟温度 24.7℃；
 - 访问 `http://10.3.42.110:8000/temperature/厨房` 显示“暂无数据”。
 
 ### 6.3.2 前端页面展示：HTML  
 
-优质的服务离不开直观的交互界面，这就像手机店需要设计明亮的橱窗和舒适的产品体验区。
+刚才我们让浏览器显示了几行字。要想让它显示标题、图片、表格等内容，就可以用到 HTML 了。
 
 ![html1](images/6_3.png)
 
@@ -252,36 +234,13 @@ if __name__ == '__main__':
 </html>
 ```
 
-**代码解释**：这个HTML代码创建了一个简单的网页。
+请同学们将以上内容保存为一个扩展名为 `.html` 的文件，用浏览器打开。修改 `title`，再修改 `h1`，看一看两次改动分别体现在哪里。前者位于 `head` 中，改动的是浏览器标签页上的标题，后者位于 `body` 中，改动的是网页正文中的一级标题。
 
-1. **基本结构**
-- `<!DOCTYPE html>` 告诉浏览器这是 HTML 文档
-- `<html></html>` 是整个网页的根元素
-- `<head></head>` **头部部分**，包含网页的元信息（不直接显示在页面上）
-- `<body></body>` **主体内容**，包含所有在浏览器中显示的内容
+`p` 表示段落，`br` 表示换行，`hr` 用于分隔内容，`b`、`i` 中的文字默认分别以粗体、斜体显示。`img` 的 `src` 属性指定图片的地址，`alt` 属性给出替代文字。`style` 中的 CSS 指定字体、颜色、边距等。`<!--` 和 `-->` 之间的内容为注释。
 
-2. **头部部分**
-- `<title></title>` 设置浏览器标签页上显示的标题
-- `<style></style>` 里面写了简单的 **CSS 样式**，用来美化页面：
-  - 设置了字体、最大宽度和边距
-  - 给标题设置了深蓝色
-  - 给图片设置了边框和响应式宽度
+这里有一个很有意思的地方。即使同学们一字未改，刷新网页，图片仍有可能发生变化。因为 `src` 中填的是一个提供随机图片的网址。浏览器取得 HTML 以后，还要根据这个地址另外请求图片。
 
-3. **主体内容**
-- `<h1></h1>` 是最大的标题，`<h2></h2>` 和 `<h3></h3>` 是次级标题
-- `<p></p>` 是段落标签，用来包裹文本（有时也会使用 `<span></span>`）
-- `<br>` 是换行符，强制在当前位置换行
-- `<hr>` 是水平线，用来分隔内容
-- `<img>` 用来显示图片：
-  - `src` 属性指定图片地址（这里用了随机图片服务）
-  - `alt` 属性是图片无法显示时的替代文本
-- `<b></b>` 使文本加粗，`<i></i>` 使文本斜体
-
-4. **注释**：用 `<!--` 和 `-->` 包裹。
-
-这个页面展示了 HTML 的基本结构和常用标签，适合初学者理解网页是如何构建的。大家也可以使用浏览器打开一个网页，**按下 `Ctrl + U` 查看这个网页的 HTML 源代码。**
-
-但是，上面的 HTML 的内容更像一个纸质展板，一旦代码确定不再改动，呈现出的内容也将没有任何变化。如果需要实现 Web 服务和用户的更好交互，需要**将静态页面改为动态**。这在 Flask 支撑的 Web 服务中可以用 `jinja2` 快速实现。
+下面考虑另外一个问题。假如全校 2000 位同学查询成绩，难道我们要事先写好 2000 个 HTML 文件吗？有了 Jinja2，我们只需写一份模板。
 
 `jinja2` 通过在原有的 HTML 文档中 **“挖空”** 来实现。例如将网页标题挖空，原有的
 
@@ -333,34 +292,7 @@ if __name__ == '__main__':
 </html>
 ```
 
-上面代码中，**Jinja2 模板引擎新增内容**有：
-
-1. 变量输出 `{{ }}`
-- `{{ page_title }}`: 动态显示页面标题
-- `{{ main_heading }}`: 动态显示主标题
-- `{{ image_url }}`: 动态设置图片地址
-
-
-2. 控制结构 `{% %}`
-- `{% if %}` 条件判断：
-  ```jinja2
-  {% if show_lorem %}{{ lorem_text }}{% else %}欢迎来到我的网站！{% endif %}
-  ```
-  根据`show_lorem`的真假显示不同内容
-
-- `{% for %}` 循环：
-  ```jinja2
-  {% for item in items %}
-  <li>{{ item }}</li>
-  {% endfor %}
-  ```
-  遍历`items`列表，为每个项目生成一个`<li>`
-
-3. 过滤器 `|`
-- `{{ description|default("默认描述") }}`
-  如果`description`不存在，就显示"默认描述"
-
-上面代码中的 `{{变量}}` 是服务器传来的数据，在服务器端编写运行的 `flask` 程序通过 `render_template()` 中的参数提供这些变量的实际值。具体实现方法可见下方的示例。
+双大括号中填写要输出的内容，`{% if ... %}`、`{% for ... %}` 等分别起选择、循环的作用。`description` 没有传进来时，`default` 还可以给出默认值。请同学们特别留意，**循环是在服务器上执行的**。假如 `items` 中有 5 个元素，在浏览器中按下 `Ctrl + U` 查看网页源代码，看到的应该是 5 对 `<li></li>`，哪里还有什么 `for` 循环呢？
 
 ### 6.3.3 简单的 `flask` + `HTML` + `jinja2` 服务示例
 
@@ -384,6 +316,7 @@ my_system/
 <html>
 <head>
     <title>设备控制台</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
     <h1>{{ room }}控制面板</h1>
@@ -399,9 +332,6 @@ my_system/
         </div>
         {% endif %}
     </div>
-
-    <!-- 静态资源示例 -->
-    <img src="{{ url_for('static', filename='room_layout.png') }}">
 </body>
 </html>
 ```
@@ -431,31 +361,16 @@ def device_control(room):
         "status": "on",
         "brightness": 75
     }
-    return render_template('device_control.html', 
-                         room=room, 
-                         device=device)
+    return render_template('device_control.html', room=room, device=device)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run()
 ```
 
 ### 6.3.4 两种数据输入方式：`GET` 和 `POST`
 
-在Web应用中，用户需要向服务器提交信息（如用户名、密码、搜索关键词等）。这些信息通过**表单**来收集和传输。表单就像现实生活中的调查问卷，包含各种输入框、选择框和提交按钮。用户在表单中填写信息后点击提交，浏览器就会将这些信息发送给服务器。
+把下面两个表单放在一起看。表单的 `action` 指定提交到哪里，`method` 指定用什么方法提交。请大家找一找，搜索框中的 `keyword`，究竟在哪一句 Python 代码中还要用到。将下面的内容保存到 `templates/forms.html` 中。
 
-表单有**两种提交方式：GET 和 POST**：
-
-1. **GET方式**：像在地址栏直接输入网址一样，所有信息都显示在URL中
-   - 适合：搜索、查看页面等不敏感操作
-   - 特点：信息可见，有长度限制
-
-2. **POST方式**：像填写保密文件一样，信息不会显示在地址栏
-   - 适合：登录、注册、上传文件等敏感操作  
-   - 特点：信息不可见，更安全
-
-用户填写表单值服务器的逻辑是：**网页前端填写表单，`flask` 后端获取数据**。
-
-前端HTML表单示例：
 ```html
 <!-- GET方式表单 -->
 <form method="get" action="/search">
@@ -471,198 +386,124 @@ if __name__ == '__main__':
 </form>
 ```
 
-后端Flask获取数据：
+在服务器上运行下面的程序，在本机访问 `http://127.0.0.1:5000/`，分别试一试两个提交按钮。下面只演示如何接收数据，试验时随手填几个字母就可以了。
+
 ```python
-from flask import Flask, request
+from flask import Flask, render_template, request
+from markupsafe import escape
 
 app = Flask(__name__)
 
-# 处理GET请求（搜索功能）
+
+@app.route('/')
+def forms():
+    return render_template('forms.html')
+
+
 @app.route('/search')
 def search():
     keyword = request.args.get('keyword', '')  # 从URL参数获取
-    return f"正在搜索：{keyword}"
+    return f"正在搜索：{escape(keyword)}"
 
-# 处理POST请求（登录功能）  
+
 @app.route('/login', methods=['GET', 'POST'])
 def login():
     if request.method == 'POST':
         username = request.form.get('username')  # 从表单数据获取
         password = request.form.get('password')
-        return f"用户 {username} 正在登录..."
-    
-    # GET请求返回登录表单页面
+        return f"收到了用户 {escape(username)} 提交的表单"
+
     return "请填写登录表单"
+
+
+if __name__ == "__main__":
+    app.run()
 ```
 
-下面详细讲解关于 GET 的一些细节。用户在网页上填写 GET 方式表单，按下“提交”键后，就**向服务器提供了一个 GET 请求**。
+假设在搜索框中输入 `Python` 并提交，浏览器访问的路径连同查询字符串为 `/search?keyword=Python`。问号后面有多组参数时，通常用 `&` 分隔。例如 `/search?keyword=Python&page=2` 中，`request.args.get("page")` 得到的是字符串 `"2"`。
 
-**GET 请求**是一个 **URL**。这个 URL 就像快递单号，包含了所有必要的信息。让我们分解一个典型的 GET 请求 URL：
+有些同学把输入框的 `name` 改成 `q`，忘了改 Python 程序。服务器照常收到请求，调用的也是 `search`，偏偏怎么搜都搜不到。这时请看一看浏览器地址栏里究竟写的是 `q=Python` 还是 `keyword=Python`。
 
-```
-http://www.example.com/search?keyword=空调&category=家电&page=1
-```
+直接在地址栏中输入上述网址也可以发出 GET 请求。**URL 只是请求中用到的地址**。例如，直接在地址栏中访问 `/login` 和提交上面的登录表单，路径完全相同，执行结果却大不相同。前者发出 GET 请求，后者发出 POST 请求，表单数据放在请求体中，用 `request.form` 读取。
 
-- **URL组成部分：**
-    - **协议**：`http://` - 传输协议
-    - **域名**：`www.example.com` - 服务器地址
-    - **路径**：`/search` - 具体的功能页面
-    - **查询参数**：`?keyword=空调&category=家电&page=1` - 用户提交的数据
-
-* **查询参数格式：**
-    - 以 `?` 开始
-    - 多个参数用 `&` 连接
-    - 每个参数格式：`参数名=参数值`
-
-在 Web 服务提供的表单中填写相关信息后提交，和直接在浏览器输入 `http://www.example.com/search?keyword=空调&category=家电&page=1` 是完全相同的。
-
-常见GET请求示例：
-
-- 1. **搜索功能**
-    ```
-    /search?q=手机&brand=苹果&price=5000
-    ```
-    （搜索关键词"手机"，品牌"苹果"，价格"5000"）
-
-* 2. **分页浏览**
-    ```
-    /products?page=2&size=20&sort=price
-    ```
-    第2页，每页20条，按价格排序
-
-- 3. **筛选条件**
-    ```
-    /hotels?city=北京&checkin=2024-01-01&checkout=2024-01-03
-    ```
-    北京酒店，入住2024年1月1日，退房1月3日
-
-**实际应用场景：**
-- 搜索框：使用GET，用户输入"空调"后，URL变成 `/search?keyword=空调`
-- 登录页面：使用POST，用户输入用户名密码后，信息安全传输到服务器
-- 商品筛选：使用GET，用户选择条件后，URL包含所有筛选参数
-- 新闻浏览：使用GET，用户点击分页按钮，URL显示当前页码
-
-下面再给出一个用 POST 方式实现的的用户登录系统示例：
-
-**文件：app_form.py**
-```python
-from flask import Flask, request, render_template_string
-
-app = Flask(__name__)
-
-# GET方式：显式参数传递
-@app.route('/search')
-def search_products():
-    keyword = request.args.get('q', '')  # 获取URL参数
-    return f"正在搜索：{keyword}"
-
-# POST方式：隐式表单提交
-@app.route('/login', methods=['GET', 'POST'])
-def user_login():
-    if request.method == 'POST':
-        # 解析表单数据
-        username = request.form.get('username')
-        password = request.form.get('password')
-        return f"用户 {username} 登录验证中..."
-    
-    # GET请求返回表单页面
-    return render_template_string('''
-        <form method="post">
-            <input type="text" name="username" placeholder="用户名">
-            <input type="password" name="password" placeholder="密码">
-            <button type="submit">登录</button>
-        </form>
-    ''')
-
-if __name__ == '__main__':
-    app.run(debug=True)
-```
+密码框将密码显示成一串小圆点，提交以后地址栏中又没有密码，是否就可以放心了？这两件事都不能使传输中的密码自动加密。实际传送登录信息要用 HTTPS。关于表单数据发往何处，可以参阅 [MDN 的说明](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data)。
 
 ### 6.3.5 用户登录
 
-在 Flask 框架中实现登录功能，本质是通过**会话机制**维护用户状态。我们通过账密登录、会话 ID 和数据库交互（这里只运用到基本的数据库操作，对于数据库操作的详解请见 **第 7 节**）来构建完整流程。
+上面的程序有一个相当严重的问题。哪怕用户名、密码都是我随手乱敲的，服务器也照样收到了表单。收到表单以后，至少还有两件事要做。
 
-会话机制就像去银行办业务，拿到一张**专属号码牌**。详细来说，当某位用户登录网站时，服务器会创建一个“**会话**”（Session），记录用户的登录状态等信息，并生成一个唯一的“**会话 ID**”。同时，服务器会把这个 ID 通过一个叫 **Cookie** 的小文件，存到该用户的浏览器里。接下来，在用户浏览网站的每一步操作中，浏览器都会自动出示这个“号码牌”（会话 ID），服务器通过它就能认出已经登录的用户，无需反复输入密码，直到点击“退出登录”或关闭浏览器。
+1. 在数据库中找到相应的用户，核对密码。
+2. 我在登录页面输入过一次密码，接下来查语文成绩、查数学成绩，总不至于每查一次再输一次密码。服务器如何知道这几次请求是我发来的呢？
 
-`flask` 内置了会话管理功能，它通过 `session` 对象实现。在 Python 代码上看，这个过程就像在服务器维护一个 Python 字典，用户登录时添加关于该用户的键值对，退出登录时删除，判断用户是否登录则调用表达式 `element in dic` 。实际上，用户认证成功后，系统将用户名存入 `session` 字典，浏览器会自动保存加密后的 Cookie。后续请求中通过检查 `session` 是否存在用户标识来判断登录状态。
+第 2 件事可以借助**会话**（session）来完成。在 Flask 的默认实现中，服务器将会话数据签名后交给浏览器保存在 Cookie 中，浏览器在后续符合条件的请求中带上 Cookie。签名用来检验数据有没有被改动，里面的内容用户仍有可能看到，所以请不要把密码放进去。具体可参阅 [Flask 中有关 session 的说明](https://flask.palletsprojects.com/en/stable/quickstart/#sessions)。
 
-具体实现代码如下。
+下面的程序供大家在本机试验。为省去注册这一步，我在内存数据库中事先加了一位用户名为 `test`、密码为 `abc123` 的用户。数据库中保存的是密码的散列值，核对时调用现成的函数（参见 [Flask 教程](https://flask.palletsprojects.com/en/stable/tutorial/views/)）。数据库部分的代码可以看完 **第 7 节** 再回来看。
 
 ```python
-from flask import Flask, request, redirect, session, render_template_string
-import sqlite3
 import secrets
+import sqlite3
+
+from flask import Flask, redirect, request, session
+from markupsafe import escape
+from werkzeug.security import check_password_hash, generate_password_hash
 
 app = Flask(__name__)
-app.secret_key = secrets.token_hex(32)  # 密钥，越复杂越好
+app.secret_key = secrets.token_bytes(32)
+db = sqlite3.connect(":memory:")
+db.execute("CREATE TABLE users (name TEXT PRIMARY KEY, pwd TEXT)")
+db.execute("INSERT INTO users VALUES (?, ?)",
+           ("test", generate_password_hash("abc123")))
+db.commit()
 
-# 简易用户表结构
-def init_db():
-    conn = sqlite3.connect('users.db')
-    conn.execute('''CREATE TABLE IF NOT EXISTS users (
-        id INTEGER PRIMARY KEY,
-        username TEXT UNIQUE,
-        password TEXT
-    )''')
-    conn.close()
 
-@app.route('/login', methods=['GET', 'POST'])
+@app.route("/login", methods=["GET", "POST"])
 def login():
-    if request.method == 'POST':
-        # 获取用户输入的用户名和口令
-        username = request.form.get('username')
-        password = request.form.get('password')
-
-        # 数据库操作
-        conn = sqlite3.connect('users.db')
-        cursor = conn.cursor()
-        cursor.execute("SELECT password FROM users WHERE username=?", (username,))
-        result = cursor.fetchone()
-        conn.close()
-
-        # 认证
-        if result and result[0] == password:
-            session['user'] = username  # 建立会话状态
-            return redirect('/dashboard')
-        else:
-            return "认证失败"
-    
-    return render_template_string('''
+    if request.method == "GET":
+        return """
         <form method="post">
-            <input type="text" name="username" required>
+            <input name="username" required>
             <input type="password" name="password" required>
-            <button type="submit">登录</button>
+            <button>登录</button>
         </form>
-    ''')
+        """
+    name = request.form.get("username", "")
+    pwd = request.form.get("password", "")
+    row = db.execute("SELECT pwd FROM users WHERE name=?", (name,)).fetchone()
+    if row is None or not check_password_hash(row[0], pwd):
+        return "认证失败"
+    session["user"] = name
+    return redirect("/dashboard")
 
-@app.route('/dashboard')
+
+@app.route("/dashboard")
 def dashboard():
-    if 'user' not in session:
-        return redirect('/login')
-    return f"欢迎回来，{session['user']}"
+    if "user" not in session:
+        return redirect("/login")
+    return f"""
+    欢迎回来，{escape(session["user"])}
+    <form method="post" action="/logout"><button>退出登录</button></form>
+    """
 
-@app.route('/logout')
+
+@app.route("/logout", methods=["POST"])
 def logout():
-    session.pop('user', None)
-    return redirect('/login')
+    session.clear()
+    return redirect("/login")
 
-if __name__ == '__main__':
-    init_db()
-    app.run(debug=True)
+
+if __name__ == "__main__":
+    app.run(threaded=False)
 ```
 
-有时，我们的信息系统不希望让未登录的用户访问特定路由。这就是**路由保护**。路由保护可以采用装饰器模式，在需要登录的视图函数（如dashboard）体代码前添加 `if 'user' not in session` 的条件判断（它和 `if not 'user' in session` 是完全等价的）。实际开发中可以将此逻辑封装成**装饰器**，例如：
+请直接运行这个文件，访问 `http://127.0.0.1:5000/dashboard`。登录前、登录后、退出登录后各访问一次。程序为了便于试验，采用单线程，每次重新运行时数据库和密钥也都重新生成。
 
-```python
-def login_required(view):
-    def wrapped_view(*args, **kwargs):
-        if 'user' not in session:
-            return redirect('/login')
-        return view(*args, **kwargs)
-    return wrapped_view
+现在请同学们删掉 `dashboard` 中的前两行，把后面的返回语句暂且改成 `return "全班成绩"`。再精美的登录页面也拦不住一位知道 `/dashboard` 这个地址的同学。可见要在**提供数据的那一个函数中**检查登录状态。即使已经登录，查成绩时还应根据该用户的权限限定能查到哪些记录。
 
-@app.route('/settings')
-@login_required
-def settings():
-    return "用户设置页面"
-```
+---
+
+## “信息系统与应用（上）”总结
+
+1. 信息系统的五个组成要素为**硬件、软件、数据、通信网络和用户**。画完信息系统框图，请沿着自己画的箭头，口述一遍每一项功能是如何实现的。
+2. 搭建信息系统需要经过**前期准备、开发搭建、测试完善**三个阶段。设计一张数据表应该有哪些字段、用 SQL 创建这张表、向表中写入一条数据检验结果，分别属于哪个阶段？
+3. 访问 Web 服务器时，先弄清楚访问的是**哪台计算机、哪个端口、哪个路由**，再考虑客户端用什么方式传递了哪些参数，服务器接收之后调用哪个函数、返回什么内容。
+4. 上机实践时，建议大家至少实现一次**在一台电脑上运行 `flask` 程序，在另一台电脑上通过浏览器访问自己写的网页**。仅在服务器上访问 `127.0.0.1`，会使我们错过很多很有意思的调试机会。

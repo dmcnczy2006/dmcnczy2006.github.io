@@ -178,3 +178,7 @@ node_modules/
 
 # Local browser-validation screenshots
 .validation/
+
+notes/itzjgk/reference/
+
+tmp/

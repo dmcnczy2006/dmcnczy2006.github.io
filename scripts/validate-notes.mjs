@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const port = 7100;
+const port = Number(process.env.NOTES_TEST_PORT || 57123);
 const origin = `http://127.0.0.1:${port}`;
 const server = spawn(process.execPath, [resolve(root, 'scripts/dev-server.mjs'), '--host', '127.0.0.1', '--port', String(port)], { cwd: root, stdio: ['ignore', 'pipe', 'pipe'] });
 let serverOutput = '';
@@ -48,9 +48,11 @@ try {
   await page.goto(`${origin}/notes.html`);
   await page.waitForSelector('#notes-list .note-link');
   assert.equal(await page.locator('#notes-list .note-link').count(), manifest.notes.length, 'Published note count');
-  assert.match(await page.locator('[data-notes-count]').textContent(), /07/);
+  assert.equal(await page.locator('[data-notes-count]').textContent(), String(manifest.notes.length).padStart(2, '0'), 'Displayed note count');
   await page.screenshot({ path: resolve(root, '.validation/notes-desktop.png') });
 
+  const sectionTargets = new Set();
+  const sectionLinks = [];
   for (const note of manifest.notes) {
     await page.goto(`${origin}/${note.url}`);
     await page.waitForSelector('.markdown-body.is-rendered', { timeout: 30000 });
@@ -62,12 +64,30 @@ try {
     assert.ok(overflow <= 1, `${note.path}: desktop horizontal overflow (${overflow}px)`);
     const brokenImages = await page.locator('#note-content img').evaluateAll(images => images.filter(image => image.complete && image.naturalWidth === 0).map(image => image.src));
     assert.deepEqual(brokenImages, [], `${note.path}: images load`);
+    if (note.path.startsWith('itzjgk/')) {
+      const title = note.title.replace(/^\d+\s+/, '');
+      const summary = await page.locator('#toc-links .toc-level-2').last().textContent();
+      assert.equal(summary, `“${title}”总结`, `${note.path}: closing summary`);
+      assert.deepEqual(await page.locator('#note-content .katex-error').allTextContents(), [], `${note.path}: math renders`);
+      const sections = await page.locator('#note-content').evaluate(article => ({
+        ids: Array.from(article.querySelectorAll('h2, h3, h4'), h => h.id),
+        links: Array.from(article.querySelectorAll('a[href*=".html#"]'), link => link.href)
+      }));
+      for (const id of sections.ids) sectionTargets.add(`/${note.url}#${id}`);
+      for (const href of sections.links) {
+        const url = new URL(href);
+        if (url.origin === origin) sectionLinks.push(url.pathname + decodeURIComponent(url.hash));
+      }
+    }
   }
+  for (const link of sectionLinks) assert.ok(sectionTargets.has(link), `Missing section: ${link}`);
 
   await page.goto(`${origin}/notes/itzjgk/note_4.html`);
   await page.waitForSelector('.markdown-body.is-rendered');
-  assert.equal(await page.locator('#note-content').getAttribute('data-reading-minutes'), '12');
-  assert.match(await page.locator('[data-reading-time]').textContent(), /12/);
+  const pythonNote = manifest.notes.find(note => note.path === 'itzjgk/note_4');
+  assert.ok(Number.isInteger(pythonNote.minutes) && pythonNote.minutes > 0);
+  assert.equal(await page.locator('#note-content').getAttribute('data-reading-minutes'), String(pythonNote.minutes));
+  assert.equal((await page.locator('[data-reading-time]').textContent()).match(/\d+/)?.[0], String(pythonNote.minutes));
   assert.ok(await page.locator('#note-content .katex').count() > 0, 'Inline math renders');
   assert.ok(await page.locator('#note-content .hljs-keyword').count() > 0, 'Code highlighting renders');
   assert.ok(await page.locator('#toc-links a').count() > 5, 'Table of contents renders');
