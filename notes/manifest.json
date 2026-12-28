@@ -7,7 +7,7 @@
       "title": "1 引言",
       "description": "欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考查形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外",
       "date": "2025-04-17",
-      "minutes": 5,
+      "minutes": 6,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -181,9 +181,9 @@
       "path": "itzjgk/note_17",
       "url": "notes/itzjgk/note_17.html",
       "title": "17 随机数题",
-      "description": "同学们有没有想过，出题老师自己在电脑上将程序运行两遍，得到的结果都未必相同，怎么还好意思让我们在纸上写出程序的运行结果呢？",
+      "description": "假如考试的时候允许同学们带一台装有 Python 的电脑进考场，程序阅读题应该就没有什么难度了。将程序一字不差地抄进去，按一下 F5 即可。",
       "date": "",
-      "minutes": 6,
+      "minutes": 14,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -192,9 +192,9 @@
       "path": "itzjgk/note_18",
       "url": "notes/itzjgk/note_18.html",
       "title": "18 流程图与复杂程序进阶",
-      "description": "相信同学们在做信息技术试卷时都有过这样的经历。一个程序，赋值语句认识，分支语句认识，循环语句也认识，连程序中用到的几个 Python 函数都恰巧背过。把它们放在一起，从第一行读到最后一行，竟然完全不知道这个程序想干什么。",
+      "description": "假如有位同学拿着一道《信息技术》的压轴题来问我，我给他讲了半天，终于把题目中每一个变量的含义都解释清楚了。这位同学听完以后恍然大悟，自己将三个空都填了出来。临走的时候他又问了我一个问题。",
       "date": "",
-      "minutes": 12,
+      "minutes": 28,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
