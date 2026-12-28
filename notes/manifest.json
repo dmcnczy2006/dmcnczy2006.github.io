@@ -7,7 +7,7 @@
       "title": "1 引言",
       "description": "欢迎阅读《信息技术》系列笔记！《信息技术》作为浙江省高考的特色学科，无疑训练了高中生的技术理解、数据算法与代码开发能力；而高考笔试的考查形式与市面上不同的模拟考题也引发了同学们的一些担忧。在和学弟学妹的接触中我经常被问到“如何学好信息技术”，但在短时间内对这个问题做出明确的回答对我来说颇有难度。此外",
       "date": "2025-04-17",
-      "minutes": 6,
+      "minutes": 5,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -84,7 +84,7 @@
       "title": "8 数组与排序",
       "description": "从这一节开始，我们正式进入选择性必修《数据与数据结构》的学习。对于已经学完这本书的同学，请先尝试回答一个问题。数组、链表、栈、队列和二叉树，分别可以用 Python 中的哪一种内置数据类型来表示？",
       "date": "",
-      "minutes": 10,
+      "minutes": 11,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -106,7 +106,7 @@
       "title": "10 队列",
       "description": "请同学们排成一列，准备拍一张集体照。站在队首的同学先走到队尾去，原先排在第二位的同学就成了队首。现在请问，除了第一位同学之外，还有哪几位同学需要移动？",
       "date": "",
-      "minutes": 8,
+      "minutes": 9,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -139,7 +139,7 @@
       "title": "13 查找",
       "description": "请同学们在一本按学号顺序装订好的全年级答题卷中找到自己的答题卷。现在将要求稍作修改，请在这叠答题卷中找到一张得分为 47 分的答题卷。两次查找，你会采用相同的方法吗？",
       "date": "",
-      "minutes": 7,
+      "minutes": 8,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -161,7 +161,7 @@
       "title": "15 链表与抽象数据类型（下）",
       "description": "上节我们花了一定的篇幅介绍如何使用类来实现链表。如果同学们觉得写来写去颇为麻烦，甚至有一种“绕了半天，终于把 Python 已经有的功能又实现了一遍”的感觉，那么这节我们就来看看试卷中经常采用的几种简化的写法。",
       "date": "",
-      "minutes": 16,
+      "minutes": 19,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
@@ -194,7 +194,7 @@
       "title": "18 流程图与复杂程序进阶",
       "description": "假如有位同学拿着一道《信息技术》的压轴题来问我，我给他讲了半天，终于把题目中每一个变量的含义都解释清楚了。这位同学听完以后恍然大悟，自己将三个空都填了出来。临走的时候他又问了我一个问题。",
       "date": "",
-      "minutes": 28,
+      "minutes": 30,
       "categoryZh": "信息技术",
       "categoryEn": "Information technology",
       "categoryOrder": 1
